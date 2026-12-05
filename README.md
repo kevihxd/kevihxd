@@ -111,7 +111,7 @@ operator:
       <td><code>LAB ACTIVO</code><br />FinTech · IA</td>
       <td>Terminal cuantitativa en tiempo real con grafo <strong>LangGraph</strong> de 4 agentes vía SSE, análisis SMC/ICT (BSL/SSL, FVG, EMA) y memoria vectorial episódica <code>Vector(768)</code>.</td>
       <td><code>Python 3.12</code> <code>FastAPI</code> <code>LangGraph</code> <code>Next.js 15</code> <code>TimescaleDB</code> <code>pgvector</code></td>
-      <td align="center"><a href="https://github.com/kevihxd" target="_blank"><img src="https://img.shields.io/badge/REPO-0D0C0E?style=flat-square&logo=github" alt="Repo Trading" /></a></td>
+      <td align="center"><a href="https://github.com/kevihxd/quant-ai-orchestrator" target="_blank"><img src="https://img.shields.io/badge/REPO-0D0C0E?style=flat-square&logo=github" alt="Repo Trading" /></a></td>
     </tr>
     <tr>
       <td><strong>LAMKARGA TMS &amp; GPS</strong></td>
