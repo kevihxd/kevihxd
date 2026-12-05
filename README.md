@@ -83,7 +83,7 @@ operator:
       <td><code>EN VIVO</code><br />Salud · SGC</td>
       <td>Sistema integral de Gestión Documental ISO 9001, Talento Humano, Control de Calidad y Habilitación para IPS Clinical House con flujos de aprobación, auditoría y LMS.</td>
       <td><code>Java 21</code> <code>Spring Boot 3</code> <code>JWT</code> <code>React</code> <code>PostgreSQL</code></td>
-      <td align="center"><a href="https://clinova.clinicalhouse.co/" target="_blank"><img src="https://img.shields.io/badge/LIVE-E84A4A?style=flat-square" alt="Clinova Live" /></a></td>
+      <td align="center"><a href="https://clinova.clinicalhouse.co/" target="_blank"><img src="https://img.shields.io/badge/LIVE-E84A4A?style=flat-square" alt="Clinova Live" /></a><br /><a href="https://github.com/kevihxd/CLINOVA-FRONTEND" target="_blank"><img src="https://img.shields.io/badge/REPO-0D0C0E?style=flat-square&logo=github" alt="Clinova Repo" /></a></td>
     </tr>
     <tr>
       <td><strong>NEXACORE OPS</strong></td>
@@ -104,7 +104,7 @@ operator:
       <td><code>EN VIVO</code><br />Media · Signage</td>
       <td>Reproductor web de TV y listas en bucle diseñado para señalización digital y reproducción continua en pantallas institucionales.</td>
       <td><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Vercel</code></td>
-      <td align="center"><a href="https://housetv.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/LIVE-E84A4A?style=flat-square" alt="HouseTV Live" /></a></td>
+      <td align="center"><a href="https://housetv.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/LIVE-E84A4A?style=flat-square" alt="HouseTV Live" /></a><br /><a href="https://github.com/kevihxd/HOUSETV" target="_blank"><img src="https://img.shields.io/badge/REPO-0D0C0E?style=flat-square&logo=github" alt="HouseTV Repo" /></a></td>
     </tr>
     <tr>
       <td><strong>QUANT·AI ORCHESTRATOR</strong></td>
@@ -125,7 +125,7 @@ operator:
       <td><code>PRODUCCIÓN</code><br />Retail · Lab</td>
       <td>Plataforma integral para laboratorio técnico: inventario de repuestos, órdenes de reparación en tiempo real, estados de diagnóstico y facturación.</td>
       <td><code>Next.js</code> <code>TypeScript</code> <code>Spring Boot</code> <code>MySQL 8.0</code></td>
-      <td align="center"><a href="https://github.com/kevihxd" target="_blank"><img src="https://img.shields.io/badge/REPO-0D0C0E?style=flat-square&logo=github" alt="Repo Dogocell" /></a></td>
+      <td align="center"><a href="https://github.com/kevihxd/dogocell" target="_blank"><img src="https://img.shields.io/badge/REPO-0D0C0E?style=flat-square&logo=github" alt="Repo Dogocell" /></a></td>
     </tr>
     <tr>
       <td><strong>POWER LAB &amp; IoT</strong></td>
